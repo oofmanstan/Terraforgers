@@ -1,0 +1,15 @@
+{
+    "name": "Terraforgers",
+    "version": "0.1.0",
+    "title": "Terraforgers",
+    "author": "studla_2",
+    "factorio_version": "2.1",
+    "dependencies":
+    [
+    "quality",
+    "Space-Warfare"
+    ],
+    "space_travel_required": true,
+    "description": "NPC addon mod for Space Warfare."
+}
+
