@@ -21,7 +21,7 @@ PROGRESSION HAPPENS IN SIX PHASES:
 ]]
 
 local function progression(phase)
-    local debug = true
+    local debug = false
     if storage.progression < phase then
         if phase == 1 then
             storage.drone_timer.ticks_remaining = storage.drone_timer.default / storage.enemy_cooldown_multiplier

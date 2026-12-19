@@ -85,6 +85,8 @@ data:extend{{
                 {item_stack("solar-panel", 3, "legendary")},
                 {item_stack("solar-panel", 4, "legendary")},
                 {item_stack("solar-panel", 5, "legendary")},
+                {item_stack("accumulator", 1, "legendary")},
+                {item_stack("accumulator", 2, "legendary")},
             },
         },
         Gunship = {

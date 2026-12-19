@@ -1,6 +1,6 @@
 ---------------------------------------------------------------------------------------------------
 Version: 0.1.0
-Date: 17. 12. 2026
+Date: 18. 12. 2026
   Bugfixes:
     - Fixed various issues with progression.
   Major Features:
